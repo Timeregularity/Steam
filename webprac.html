@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .flexbox {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: 134vh;
+    top: 140vh;
+}
+
+.product {
+    height: 186.51px;
+    width: 306px;
+    margin-bottom: 10px;
+}
+
+.product-image {
+    width: 100%;
+    height: auto;
+}
+
+.Todays_Deal {
+    font-family: "Motiva Sans", Sans-serif;
+    background-color: #B3DFFF;
+    text-align: center;
+    padding: 5px;
+}
+
+.green {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+.discount {
+    height: 35px;
+    width: 105px;
+    background-color: #4c6b22;
+    color: #BEEE11;
+    font-weight: 500;
+    font-family: "Motiva Sans", Sans-serif;
+    font-size: 22px;
+    text-align: center;
+    padding: 5px;
+}
+
+.discounted_price {
+    margin-left: 10px;
+    text-align: center;
+}
+
+.before {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.after {
+    color: #000;
+    font-weight: bold;
+}
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="flexbox">
+        <div class="product">
+            <a>
+                <img class="product-image" src="STEAM/images/CO-UP.jpg" alt="CO-OP">
+            </a>
+            <div class="Todays_Deal">
+                Today's Deal
+                <div class="green">
+                    <div class="discount">-50%</div>
+                    <div class="discounted_price">
+                        <div class="before">₹ 899</div>
+                        <div class="after">₹ 449</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="product">
+            <a>
+                <img class="product-image" src="STEAM/images/CAVALRY GIRLS.jpg" alt="Cavalry Girls">
+            </a>
+            <div class="Todays_Deal">
+                Today's Deal
+                <div class="green">
+                    <div class="discount">-50%</div>
+                    <div class="discounted_price">
+                        <div class="before">₹ 899</div>
+                        <div class="after">₹ 449</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+       
+</body>
+</html>
